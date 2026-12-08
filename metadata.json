@@ -1,0 +1,6 @@
+{
+  "name": "Pen Fight",
+  "description": "3D classroom desk Pen Fight game for mobile and PC with online multiplayer, smart bots, pass-and-play, and the OG pen collection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
